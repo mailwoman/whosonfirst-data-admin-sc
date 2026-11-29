@@ -9,6 +9,18 @@
     "geom:bbox":"56.27267,-7.13553,56.27267,-7.13553",
     "geom:latitude":-7.13553,
     "geom:longitude":56.27267,
+    "gn:admin1_code":"11876017",
+    "gn:asciiname":"Coetivy",
+    "gn:country_code":"SC",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13580365,
+    "gn:latitude":-7.13553,
+    "gn:longitude":56.27267,
+    "gn:modification_date":"2026-02-01",
+    "gn:name":"Coetivy",
+    "gn:timezone":"Indian/Mahe",
     "iso:country":"SC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678233 (Outer Islands), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13580365: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13580365"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895056553,
-    "wof:lastmodified":1795735201,
+    "wof:lastmodified":1795933104,
     "wof:name":"Coetivy",
     "wof:parent_id":85678233,
     "wof:placetype":"locality",

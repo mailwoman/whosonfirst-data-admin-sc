@@ -9,7 +9,19 @@
     "geom:bbox":"53.67087,-5.6903,53.67087,-5.6903",
     "geom:latitude":-5.6903,
     "geom:longitude":53.67087,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Desroches",
+    "gn:country_code":"SC",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13527032,
+    "gn:latitude":-5.6903,
+    "gn:longitude":53.67087,
+    "gn:modification_date":"2026-01-25",
+    "gn:name":"Desroches",
     "gn:population":60,
+    "gn:timezone":"Indian/Mahe",
     "iso:country":"SC",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85678241 (Anse Boileau), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13527032: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13527032"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895092532,
-    "wof:lastmodified":1795746193,
+    "wof:lastmodified":1795933104,
     "wof:name":"Desroches",
     "wof:parent_id":85678241,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"55.50344,-4.63937,55.50344,-4.63937",
     "geom:latitude":-4.63937,
     "geom:longitude":55.50344,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"South Point",
+    "gn:country_code":"SC",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694893,
+    "gn:latitude":-4.63937,
+    "gn:longitude":55.50344,
+    "gn:modification_date":"2026-02-01",
+    "gn:name":"South Point",
+    "gn:timezone":"Indian/Mahe",
     "iso:country":"SC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678311 (Mont Fleuri), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694893: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694893"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895056549,
-    "wof:lastmodified":1795735201,
+    "wof:lastmodified":1795933104,
     "wof:name":"South Point",
     "wof:parent_id":85678311,
     "wof:placetype":"locality",

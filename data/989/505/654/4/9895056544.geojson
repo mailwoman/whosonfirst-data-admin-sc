@@ -9,7 +9,19 @@
     "geom:bbox":"55.72206,-4.33109,55.72206,-4.33109",
     "geom:latitude":-4.33109,
     "geom:longitude":55.72206,
+    "gn:admin1_code":"14",
+    "gn:asciiname":"Grand'Anse",
+    "gn:country_code":"SC",
+    "gn:dem":5,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8629285,
+    "gn:latitude":-4.33109,
+    "gn:longitude":55.72206,
+    "gn:modification_date":"2025-10-02",
+    "gn:name":"Grand'Anse",
     "gn:population":4344,
+    "gn:timezone":"Indian/Mahe",
     "iso:country":"SC",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85678295 (Grand'Anse Praslin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8629285: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8629285"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895056544,
-    "wof:lastmodified":1795735201,
+    "wof:lastmodified":1795933104,
     "wof:name":"Grand'Anse",
     "wof:parent_id":85678295,
     "wof:placetype":"locality",

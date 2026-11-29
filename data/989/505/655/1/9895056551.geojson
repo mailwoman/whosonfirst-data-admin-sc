@@ -9,7 +9,19 @@
     "geom:bbox":"55.46879,-4.6401,55.46879,-4.6401",
     "geom:latitude":-4.6401,
     "geom:longitude":55.46879,
+    "gn:admin1_code":"30",
+    "gn:asciiname":"Roche Caiman",
+    "gn:country_code":"SC",
+    "gn:dem":-1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694896,
+    "gn:latitude":-4.6401,
+    "gn:longitude":55.46879,
+    "gn:modification_date":"2025-10-02",
+    "gn:name":"Roche Ca\u00efman",
     "gn:population":3828,
+    "gn:timezone":"Indian/Mahe",
     "iso:country":"SC",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85678315 (Plaisance), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694896: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694896"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895056551,
-    "wof:lastmodified":1795735201,
+    "wof:lastmodified":1795933104,
     "wof:name":"Roche Ca\u00efman",
     "wof:parent_id":85678315,
     "wof:placetype":"locality",
