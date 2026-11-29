@@ -9,6 +9,19 @@
     "geom:bbox":"55.76008,-4.33036,55.76008,-4.33036",
     "geom:latitude":-4.33036,
     "geom:longitude":55.76008,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Cap Samy",
+    "gn:country_code":"SC",
+    "gn:dem":1,
+    "gn:elevation":23,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694888,
+    "gn:latitude":-4.33036,
+    "gn:longitude":55.76008,
+    "gn:modification_date":"2017-09-14",
+    "gn:name":"Cap Samy",
+    "gn:timezone":"Indian/Mahe",
     "iso:country":"SC",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85678265 (Baie Sainte Anne), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694888: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694888"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895056548,
-    "wof:lastmodified":1795735201,
+    "wof:lastmodified":1795933104,
     "wof:name":"Cap Samy",
     "wof:parent_id":85678265,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"55.4462,-4.59093,55.4462,-4.59093",
     "geom:latitude":-4.59093,
     "geom:longitude":55.4462,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"La Gouge",
+    "gn:country_code":"SC",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694884,
+    "gn:latitude":-4.59093,
+    "gn:longitude":55.4462,
+    "gn:modification_date":"2017-09-14",
+    "gn:name":"La Gouge",
+    "gn:timezone":"Indian/Mahe",
     "iso:country":"SC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678247 (Anse Etoile), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694884: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694884"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895056545,
-    "wof:lastmodified":1795735201,
+    "wof:lastmodified":1795933104,
     "wof:name":"La Gouge",
     "wof:parent_id":85678247,
     "wof:placetype":"locality",

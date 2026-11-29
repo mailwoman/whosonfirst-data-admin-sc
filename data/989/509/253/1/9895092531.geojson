@@ -9,7 +9,19 @@
     "geom:bbox":"53.31667,-5.76667,53.31667,-5.76667",
     "geom:latitude":-5.76667,
     "geom:longitude":53.31667,
+    "gn:admin1_code":"29",
+    "gn:asciiname":"Poivre Nord",
+    "gn:country_code":"SC",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694892,
+    "gn:latitude":-5.76667,
+    "gn:longitude":53.31667,
+    "gn:modification_date":"2026-01-25",
+    "gn:name":"Poivre Nord",
     "gn:population":8,
+    "gn:timezone":"Indian/Mahe",
     "iso:country":"SC",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85678339 (Les Mamelles), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694892: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694892"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895092531,
-    "wof:lastmodified":1795746193,
+    "wof:lastmodified":1795933104,
     "wof:name":"Poivre Nord",
     "wof:parent_id":85678339,
     "wof:placetype":"locality",
