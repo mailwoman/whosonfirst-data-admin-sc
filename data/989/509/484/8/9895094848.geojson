@@ -9,6 +9,18 @@
     "geom:bbox":"55.46315,-4.60222,55.46315,-4.60222",
     "geom:latitude":-4.60222,
     "geom:longitude":55.46315,
+    "gn:admin1_code":"12200080",
+    "gn:asciiname":"Ile Perseverance II",
+    "gn:country_code":"SC",
+    "gn:dem":9,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":12200080,
+    "gn:latitude":-4.60222,
+    "gn:longitude":55.46315,
+    "gn:modification_date":"2020-11-28",
+    "gn:name":"Ile Perseverance II",
+    "gn:timezone":"Indian/Mahe",
     "iso:country":"SC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"GeoNames division 12200080 (Ile Perseverance II): a level 1 division.",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12200080"
+        },
+        {
+            "citation":"GeoNames row 12200080: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12200080"
         }
     ],
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895094848,
-    "wof:lastmodified":1795802296,
+    "wof:lastmodified":1795933104,
     "wof:name":"Ile Perseverance II",
     "wof:parent_id":85632661,
     "wof:placetype":"region",
